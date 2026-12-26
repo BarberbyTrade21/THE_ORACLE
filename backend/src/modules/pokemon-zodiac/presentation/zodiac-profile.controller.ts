@@ -1,4 +1,12 @@
-import { Controller, Get, Query, ParseIntPipe } from '@nestjs/common';
+
+import {
+  BadRequestException,
+  Controller,
+  Get,
+  Query,
+  ParseIntPipe,
+} from '@nestjs/common';
+
 import { GetZodiacProfileUseCase } from '../application/get-zodiac-profile.use-case';
 
 @Controller('pokemon-zodiac')
@@ -13,6 +21,17 @@ export class ZodiacProfileController {
     @Query('month', ParseIntPipe) month: number,
     @Query('year', ParseIntPipe) year: number,
   ) {
-    return this.getZodiacProfileUseCase.execute(day, month, year);
+    try {
+      return this.getZodiacProfileUseCase.execute(day, month, year);
+    } catch (error) {
+      if (
+        error instanceof Error &&
+        error.message === 'Invalid date of birth.'
+      ) {
+        throw new BadRequestException(error.message);
+      }
+
+      throw error;
+    }
   }
 }
