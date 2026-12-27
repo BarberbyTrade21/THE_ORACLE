@@ -2,43 +2,64 @@
 
 **A bilingual Pokémon Zodiac and Matrix Oracle application.**
 
-THE ORACLE combines two interactive experiences in one application.
+THE ORACLE combines two interactive experiences in one application, bringing together Chinese Zodiac discovery and a cinematic Matrix-inspired oracle.
 
 ## Features
 
-### Pokémon Zodiac
+### 1. Pokémon Zodiac
+- Discover your Chinese Zodiac animal using your complete date of birth.
+- Identify the Pokémon associated with your Zodiac animal.
+- Explore personality traits, strengths, weaknesses, and elements.
+- Discover compatible, harmonious, and challenging Zodiac signs.
+- Supports English and Spanish.
 
-- Discover your Chinese zodiac animal using your full date of birth.
-- Identify the corresponding Pokémon.
-- Explore personality traits, strengths, weaknesses, elements, and compatibility.
+### 2. Matrix Oracle
 
-### Matrix Oracle
+**Blue Pill — Magic 8 Ball**
+- Enter a question and receive a randomized answer.
+- Includes an animated answer reveal.
+- Supports phone-shake interaction where the device and browser permit it.
+- Includes a button alternative.
 
-- **Blue Pill:** Ask a question and receive a Magic 8 Ball answer.
-- **Red Pill:** Discover a random wisdom message, including its origin and author when known.
-- Interactive experience with a cinematic introduction.
+**Red Pill — Wisdom Oracle**
+- Receive a randomly selected wisdom saying.
+- Displays its origin and author when known.
 
 ## Technologies
 
-- Frontend: React, TypeScript, Vite
-- Backend: NestJS, TypeScript
-- Database: SQLite
-- Architecture: Modular Monolith with Hexagonal Architecture
-- Interface: Bilingual English and Spanish
+- Frontend: React, TypeScript, and Vite.
+- Backend: NestJS and TypeScript.
+- Database: SQLite.
+- Architecture: Modular Monolith with Hexagonal Architecture.
+- Application design: Mobile-first Progressive Web App (PWA).
 
 ## Project Structure
 
-- `frontend/` — User interface and interactive experiences.
-- `backend/` — Application backend and business logic.
+- `backend/` — Backend application and domain modules.
+- `frontend/` — User interface, assets, and interactive experiences.
 
-## Team Members
+## Running the Project
 
-- **[Andres]** — [Pokemon Zodiac]
-- **[Gina]** — [The Matrix]
+### Frontend
 
-## Project Information
+```bash
+cd frontend
+npm install
+npm run dev
+```
 
-Academic project developed for the Software Development program.
+### Backend
 
-**Project:** THE ORACLE
-**Repository:** BarberbyTrade21/THE_ORACLE
+```bash
+cd backend
+npm install
+npm run start:dev
+```
+
+## Repository
+
+[THE ORACLE — GitHub](https://github.com/BarberbyTrade21/THE_ORACLE)
+
+## Project Description
+
+THE ORACLE is an academic software development project demonstrating modular application design, frontend and backend integration, interactive user experiences, and bilingual functionality.
