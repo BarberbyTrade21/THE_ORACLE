@@ -1,3 +1,4 @@
+
 export interface WisdomEntry {
   id: string;
   originalText: string;
@@ -7,5 +8,5 @@ export interface WisdomEntry {
   author: string | null;
   origin: string | null;
   source: string;
-  attributionType: 'verified' | 'paraphrase';
+  attributionType: 'verified' | 'paraphrase' | 'historical' | 'traditional';
 }
